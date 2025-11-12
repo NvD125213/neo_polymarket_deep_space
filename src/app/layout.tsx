@@ -3,8 +3,8 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { AuthProvider } from "../../contexts/AuthContext";
 import { ThemeProvider } from "../../contexts/ThemeContext";
-import { SocketProvider } from '../../contexts/SocketContext';
-import GlobalNotifications from '../../components/GlobalNotifications';
+import { SocketProvider } from "../../contexts/SocketContext";
+import GlobalNotifications from "../../components/GlobalNotifications";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -12,8 +12,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "MarketPredictor - AI-Powered Stock & Crypto Predictions",
-  description: "Predict market trends with AI-powered precision. Advanced machine learning for stock and cryptocurrency market forecasting.",
+  title: "D.Space Predictor - Stock & Crypto Predictions",
+  description:
+    "Predict market trends. Advanced machine learning for stock and crypto currency market forecasting.",
 };
 
 export default function RootLayout({
@@ -24,8 +25,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${inter.variable} font-sans antialiased transition-colors duration-300`}
-      >
+        className={`${inter.variable} font-sans antialiased transition-colors duration-300`}>
         <SocketProvider>
           <ThemeProvider>
             <AuthProvider>
